@@ -1,107 +1,70 @@
 
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>My Bio-data</title>
     <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-    <header>
-        <h1>My Bio-data</h1>
-        <p>Personal Information</p>
+<header>
+    <h1>BIO-DATA</h1>
+    <p>Personal and Educational Details</p>
+    <nav>
+        <a href="index.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+    </nav>
+</header>
 
-        <nav>
-            <a href="index.html">Resume</a>
-            <a href="biodata.html">Bio-data</a>
-        </nav>
-    </header>
+<div class="container">
 
-    <div class="container">
+<section>
+    <h2>Personal Details</h2>
+    <table>
+        <tr><th>Field</th><th>Information</th></tr>
+        <tr><td>Name</td><td>Devashree D Salunke</td></tr>
+        <tr><td>Course</td><td>Bachelor of Engineering</td></tr>
+        <tr><td>Branch</td><td>Computer Science and Engineering</td></tr>
+        <tr><td>College</td><td>Canara Engineering College</td></tr>
+        <tr><td>Phone</td><td>8660671978</td></tr>
+        <tr><td>Email</td><td>devashreesalunke9606@gmail.com</td></tr>
+        <tr><td>Nationality</td><td>Indian</td></tr>
+    </table>
+</section>
 
-        <section>
-            <h2>Personal Details</h2>
+<section>
+    <h2>Educational Details</h2>
+    <ul>
+        <li>B.E. – Canara Engineering College</li>
+        <li>12th – Govt. Pre-University College</li>
+        <li>10th – Amrita Vidyalayam</li>
+    </ul>
+</section>
 
-            <table>
-                <tr>
-                    <th>Name</th>
-                    <td>Devashree Salunke</td>
-                </tr>
+<section>
+    <h2>Hobbies and Interests</h2>
+    <ul>
+        <li>Learning new technologies</li>
+        <li>Web Development</li>
+        <li>UI/UX Designing</li>
+        <li>Listening to music</li>
+    </ul>
+</section>
 
-                <tr>
-                    <th>Course</th>
-                    <td>Bachelor of Engineering</td>
-                </tr>
+<section>
+    <h2>Declaration</h2>
+    <p>I hereby declare that the details furnished above are true and correct to the best of my knowledge.</p>
+    <p><b>Devashree D Salunke</b></p>
+</section>
 
-                <tr>
-                    <th>Branch</th>
-                    <td>Computer Science and Engineering</td>
-                </tr>
+<button onclick="printPage()">Print Bio-data</button>
 
-                <tr>
-                    <th>College</th>
-                    <td>Canara Engineering College, Mangalore</td>
-                </tr>
+</div>
 
-                <tr>
-                    <th>Email</th>
-                    <td>devashreesalunke9606@gmail.com</td>
-                </tr>
+<footer>
+    <p>© 2026 Devashree D Salunke</p>
+</footer>
 
-                <tr>
-                    <th>GitHub</th>
-                    <td>github.com/devashree-2006</td>
-                </tr>
-
-                <tr>
-                    <th>Nationality</th>
-                    <td>Indian</td>
-                </tr>
-            </table>
-        </section>
-
-        <section>
-            <h2>Educational Details</h2>
-            <ul>
-                <li>10th - Amrita Vidyalayam, Karwar - 87.6%</li>
-                <li>12th - Govt. Pre-University College, Karwar - 91.17%</li>
-                <li>B.E. CSE - Canara Engineering College - 9.255 CGPA</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Hobbies and Interests</h2>
-            <ul>
-                <li>Learning new technologies</li>
-                <li>Web development</li>
-                <li>UI/UX designing</li>
-                <li>Listening to music</li>
-            </ul>
-        </section>
-
-        <section>
-            <h2>Declaration</h2>
-            <p>
-                I hereby declare that the above information is true
-                and correct to the best of my knowledge.
-            </p>
-
-            <p><b>Place:</b> Mangalore</p>
-            <p><b>Name:</b> Devashree Salunke</p>
-        </section>
-
-        <button onclick="printPage()">Print Bio-data</button>
-
-    </div>
-
-    <footer>
-        <p>&copy; 2026 Devashree Salunke</p>
-    </footer>
-
-    <script src="script.js"></script>
-
+<script src="script.js"></script>
 </body>
 </html>
